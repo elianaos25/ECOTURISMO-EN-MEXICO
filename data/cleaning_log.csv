@@ -1,0 +1,19 @@
+etapa,paso,registros_conservados,registros_afectados,nota
+A1,Lectura de la tabla de ejemplares,1000085,0,24 de 24 columnas lógicas detectadas
+A2,"Normalizar textos (espacios, mayúsculas, vacíos a nulo)",1000085,8955672,celdas vacías convertidas a nulo
+A3,Solo México (paismapa == MEXICO),626675,373410,"fuera Colombia, Centroamérica, Caribe, EUA, Clipperton y sin país"
+A4,"Quitar fósiles, extintos y exóticas/domésticas",610081,16594,no son fauna silvestre observable
+A5,Registros marinos asignados a su estado costero,610081,29699,"ballenas, delfines y lobos marinos"
+A5,"Registros sin estado identificable (se conservan, fuera del mapa)",610081,11655,mar abierto
+B1,Mapa: longitudes con signo corregido,610081,0,
+B1,Mapa: registros válidos (coordenadas en México + estado),598425,11656,los demás no se dibujan en el mapa
+B2,Especies: subespecies agrupadas en su especie,580771,164864,
+B2,Especies: registros sin especie válida (fuera del ranking de especies),580771,29310,identificados solo a género
+B2,Familias: registros sin familia válida (fuera del ranking de familias),603660,6421,
+B2,Especies sin nombre común: nombre genérico + científico,610081,40556,108 especies
+B3,"Temporal: año inválido (<1800, futuro o vacío)",562617,47464,se conservan en mapa y ranking
+B3,Temporal: mes inválido (fuera de 1-12 o vacío),559298,50783,
+B3,Temporal: registros válidos para estacionalidad,559237,50844,
+B4,"Riesgo: registros de especies en la NOM-059 (Pr, A, P, E)",610081,89979,categoría extraída del texto
+C,Coordenadas generalizadas (especies P/E),610081,22098,~10 km
+Final,Registros guardados en el parquet,610081,0,673 especies
