@@ -1,0 +1,9 @@
+# Blueprint de Render (opcional): "New > Blueprint" lee este archivo y crea el servicio.
+# Equivale a configurar a mano Build Command y Start Command (ver README).
+services:
+  - type: web
+    name: mamiferos-ecoturismo
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:server --workers 1 --timeout 120

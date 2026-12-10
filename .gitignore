@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# El SQLite/ZIP original (2 GB) NO se sube; solo la caché ligera data/processed_mammals.parquet
+data/raw/*
+!data/raw/.gitkeep
