@@ -28,6 +28,45 @@ Flujo de interacción: **mapa (eliges un estado) → se actualizan las tarjetas,
 
 **Hilo conductor:** el endemismo ("lo que solo puedes ver aquí"). Colorea el mapa, se marca con ★ en el treemap, aparece en las tarjetas y abre la ficha. El riesgo funciona como tensión y las ANP como resolución práctica.
 
+## Decisiones de diseño según el público y el objetivo
+El público son viajeros no especialistas y operadores turísticos; el objetivo es **planear una visita respetuosa**. Cada elemento de diseño se eligió para ese contexto.
+
+### Paleta de color (`config.THEME`)
+| Color | Uso | Por qué |
+|-------|-----|---------|
+| Verde selva `#1F5C3A` / verde bosque `#7A9A3B` | Marca, títulos, endemismo, escala del mapa y del calendario | Asociación directa con naturaleza y conservación; el verde marca lo "valioso" (lo endémico) |
+| Tierra `#9C6B3C` y arena `#F6F2E9` | Fondo y elementos secundarios | Tono cálido de guía de viaje en lugar del blanco frío de un reporte técnico; evoca suelos y desiertos de México |
+| Terracota `#BC4B34` | **Reservado** para riesgo y selección | Un solo color de alerta: si algo está en rojo, es frágil o es lo que elegiste. No se usa como decoración |
+| Escala NOM-059: gris → ámbar → naranja → rojo → rojo oscuro | Treemap, ficha y tabla | Gravedad creciente tipo semáforo, intuitiva sin leer la leyenda; "sin categoría" en gris para que lo frágil resalte |
+| Escala secuencial arena → selva | Mapa y calendario | Un solo tono: más oscuro = más. Se lee sin explicación |
+
+**Accesibilidad:** el texto principal sobre el fondo arena tiene un contraste de 13.3:1, y el blanco sobre verde selva 7.9:1 (WCAG AA exige 4.5:1). El riesgo nunca depende solo del color: la ficha y la tabla muestran la categoría escrita, y las endémicas llevan el símbolo ★.
+
+### Tipografía
+**Inter** (incluida en `assets/fonts`, licencia libre OFL) es una tipografía diseñada para pantallas. Tiene números muy legibles (clave en las tarjetas y el calendario) y funciona en tamaños pequeños. La jerarquía es simple: título en verde a 2rem, secciones numeradas **1 · 2 · 3 · 4** que marcan los actos de la narrativa y etiquetas en mayúsculas pequeñas para los controles.
+
+### Lenguaje
+- **Nombre común primero** y nombre científico en cursiva como dato secundario.
+- Los títulos de sección son **preguntas del viajero** ("¿A dónde ir y qué vive ahí?", "¿Cuándo ir?"), no nombres de gráficos.
+- Los textos de hallazgo cambian con la selección y dicen la conclusión ("Más endémicas: Jalisco (75)…"). Además, se advierte que los registros reflejan el esfuerzo de muestreo.
+
+### Elección de gráficos
+| Gráfico | Pregunta que responde | Por qué este tipo |
+|---------|----------------------|-------------------|
+| Tarjetas (KPI) | ¿Vale la pena? | Cifras de gancho que se leen en un segundo |
+| Mapa de burbujas por endemismo | ¿A dónde voy? | El viajero piensa en lugares; colorear por endémicas (no por registros) convierte el mapa en argumento turístico |
+| Treemap grupo → especie | ¿Qué vive ahí? | Muestra la parte y el todo de cientos de especies a la vez e invita a explorar; las barras quedan como alternativa para comparar con precisión |
+| Calendario (heatmap grupo × mes) | ¿Cuándo voy? | Formato de calendario familiar para planear un viaje; normalizado por fila para comparar patrones |
+| Reloj de temporada (polar) | ¿En qué mes ver *esta* especie? | El año es cíclico: la forma circular lo comunica mejor que una línea, y el pico salta a la vista |
+| Ficha lateral | ¿Quién es esta especie y cómo la observo? | Convierte la especie en el protagonista de la historia, sin perder el contexto del mapa |
+| Tabla de detalle | (operadores) ¿Dónde y cuándo exactamente? | Precisión para quien planea rutas |
+
+Se evitaron a propósito los gráficos de pastel (muchas categorías), los efectos 3D y la saturación de colores categóricos. Solo el mapa de puntos por grupo usa una secuencia categórica.
+
+### Dos públicos, dos profundidades
+- **Viajero:** mapa → treemap → ficha → consejos. Recorrido visual, sin necesidad de filtros.
+- **Operador:** barra de filtros (grupo, familia, mes, riesgo, años) → tabla de detalle con localidad, fecha, altitud e institución.
+
 ## Plan de desarrollo
 
 | Fase | Entregable | Resultado |

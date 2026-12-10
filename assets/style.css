@@ -1,3 +1,12 @@
+/* Tipografía Inter (SIL Open Font License, ver assets/fonts/OFL-Inter.txt), incluida en el
+   proyecto para que se vea igual en cualquier computadora, incluso sin internet. */
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 400; font-display: swap;
+             src: url("fonts/inter-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 600; font-display: swap;
+             src: url("fonts/inter-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 700; font-display: swap;
+             src: url("fonts/inter-latin-700-normal.woff2") format("woff2"); }
+
 /* assets/style.css — Dash carga automáticamente todo lo que esté en /assets.
    Los colores replican config.THEME (si cambias la paleta, cambia también estas variables). */
 :root {
@@ -8,7 +17,7 @@
   --primary: #1F5C3A;
   --secondary: #7A9A3B;
   --earth: #9C6B3C;
-  --accent: #C8553D;
+  --accent: #BC4B34;
   --line: #E4DDCD;
   /* Colores de los componentes de Dash 4 (slider, dropdown, radio) */
   --Dash-Fill-Interactive-Strong: #1F5C3A;

@@ -73,7 +73,7 @@ figures.py     funciones puras DataFrame → go.Figure              ← lógica 
                 create_heatmap_fig, create_species_clock_fig)
 app.py         layout + ficha lateral + 8 callbacks               ← interacción
 scripts/prepare_data.py  ETL                                      ← se corre una vez
-assets/style.css, assets/topojson/                                ← estilo y contornos del mapa
+assets/style.css, assets/fonts/, assets/topojson/                 ← estilo, tipografía Inter y contornos del mapa
 ```
 
 ### Callbacks
@@ -89,7 +89,7 @@ assets/style.css, assets/topojson/                                ← estilo y c
 | 7 | `update_closing` | 7 controles | especies sensibles y ANP sugeridas |
 | 8 | `update_ficha` | 7 controles | clase del panel (`ficha open`), contenido de la ficha y reloj de temporada |
 
-**Idea clave para la defensa:** los controles globales son la **única fuente de verdad**. Un clic nunca actualiza gráficos directamente: cambia un control, y los callbacks 3 a 7 redibujan todo. Esto evita dependencias circulares y hace predecible el comportamiento.
+**Idea clave para la defensa:** los controles globales son la **única fuente de verdad**. Un clic nunca actualiza gráficos directamente: cambia un control, y los callbacks 3 a 8 redibujan todo. Esto evita dependencias circulares y hace predecible el comportamiento.
 
 Cada figura guarda en `customdata` el valor que filtra (estado, especie, grupo o familia). En el calendario, Dash no envía `customdata` de un heatmap, así que se usan `x` (mes) e `y` (grupo) de la celda. `sync_filters` identifica el origen con `ctx.triggered_id` y limpia el `clickData`, para que se pueda volver a hacer clic en el mismo elemento.
 

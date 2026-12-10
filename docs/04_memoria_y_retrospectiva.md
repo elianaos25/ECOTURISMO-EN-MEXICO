@@ -17,6 +17,8 @@
 | Calendario normalizado por fila | Registros absolutos por mes | Permite comparar el patrón de cada grupo sin que los roedores aplasten a los demás |
 | Ficha lateral que se desliza | Ficha debajo de la página | Aparece justo al hacer clic, sin perder el contexto del mapa y el treemap |
 | La especie resalta en vez de filtrar el mapa y el treemap | Filtrar todo por especie | Si filtrara, el treemap quedaría con un solo rectángulo; resaltar mantiene el contexto |
+| Incluir la tipografía Inter en el proyecto | Cargarla desde Google Fonts o solo nombrarla | Se ve igual en cualquier equipo y sin internet; antes el código la nombraba, pero el navegador usaba su fuente de respaldo |
+| Oscurecer el rojo de alerta (`#C8553D` → `#BC4B34`) | Mantener el tono original | El blanco sobre el rojo original daba 4.4:1, apenas bajo el 4.5:1 de WCAG AA; el nuevo da 5.0:1 |
 | Controles = única fuente de verdad | Cada gráfico filtra a los demás directamente | Sin ciclos entre callbacks; el comportamiento es fácil de explicar |
 | Generalizar coordenadas de especies P/E | Mostrarlas exactas | Ética de conservación (práctica común en GBIF y CONABIO) |
 

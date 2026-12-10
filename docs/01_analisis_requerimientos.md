@@ -27,7 +27,7 @@ Panel web en Dash (Plotly) que usa los ejemplares de mamíferos del **SNIB-CONAB
 | RNF-02 | Respuesta fluida | Sin SQL en los callbacks: filtros en memoria (menos de 0.5 s por interacción con un estado elegido) |
 | RNF-03 | Código defendible y fácil de modificar en vivo | 4 módulos con responsabilidad única; constantes y textos en `config.py` |
 | RNF-04 | No romperse si falta el dato procesado | Fallback: generar desde `data/raw` o usar datos de muestra con aviso visible |
-| RNF-05 | Diseño consistente | Paleta `THEME` única (selva, bosque, tierra, arena), tipografía Inter o Segoe |
+| RNF-05 | Diseño consistente y accesible | Paleta `THEME` única (selva, bosque, tierra, arena; rojo solo para riesgo), tipografía Inter incluida en `assets/fonts`, contraste ≥ 4.5:1 (WCAG AA). Justificación en `docs/02` |
 | RNF-06 | Mapa sin dependencias externas | `Scattergeo` con contornos locales en `assets/topojson`: funciona sin internet y sin token |
 | RNF-07 | Conservación | Coordenadas de especies en peligro (P) y probablemente extintas (E) generalizadas a 0.1° (~10 km) |
 

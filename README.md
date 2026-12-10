@@ -16,7 +16,7 @@ Panel interactivo en **Dash (Plotly)** que usa los ejemplares de mamíferos del 
 ├── data/processed_mammals.parquet   caché ligera (sí se sube al repo)
 ├── data/cleaning_log.csv            bitácora de limpieza
 ├── data/raw/                        aquí va el ZIP original (NO se sube)
-├── assets/style.css, assets/topojson/   estilos y contornos del mapa (sin internet)
+├── assets/style.css, assets/fonts/, assets/topojson/   estilos, tipografía Inter y contornos del mapa (sin internet)
 ├── docs/01…04_*.md
 ├── requirements.txt · Procfile · render.yaml · .python-version
 ```
@@ -122,4 +122,4 @@ Alternativa: **New → Blueprint** lee `render.yaml` y crea el servicio con esos
 
 ---
 
-**Fuente:** CONABIO, Sistema Nacional de Información sobre Biodiversidad (SNIB). Ejemplares de mamíferos, corte 2026-03-01. Revisa las licencias por proyecto en `mamiferoslicencia.csv` del ZIP original. Contornos del mapa: Natural Earth (dominio público) vía `sane-topojson` (licencia MIT).
+**Fuente:** CONABIO, Sistema Nacional de Información sobre Biodiversidad (SNIB). Ejemplares de mamíferos, corte 2026-03-01. Revisa las licencias por proyecto en `mamiferoslicencia.csv` del ZIP original. Contornos del mapa: Natural Earth (dominio público) vía `sane-topojson` (licencia MIT). Tipografía: Inter (SIL Open Font License).

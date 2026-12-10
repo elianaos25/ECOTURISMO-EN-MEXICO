@@ -21,7 +21,7 @@ THEME = {
     "primary": "#1F5C3A",       # verde selva (color principal)
     "secondary": "#7A9A3B",     # verde bosque claro
     "earth": "#9C6B3C",         # tierra / barro
-    "accent": "#C8553D",        # acento terracota (selección / alerta)
+    "accent": "#BC4B34",        # acento terracota (selección / alerta)
     "highlight": "#E0A526",     # ámbar (resaltados suaves)
 
     # Escala continua para mapas (de arena a selva)
@@ -32,12 +32,12 @@ THEME = {
         "Sin categoría": "#B9C2B3",
         "Pr": "#E0A526",
         "A": "#D9822B",
-        "P": "#C8553D",
+        "P": "#BC4B34",
         "E": "#7B2D26",
     },
 
     # Secuencia categórica (grupos/órdenes en el mapa de puntos)
-    "sequence": ["#1F5C3A", "#9C6B3C", "#E0A526", "#3E7CB1", "#C8553D",
+    "sequence": ["#1F5C3A", "#9C6B3C", "#E0A526", "#3E7CB1", "#BC4B34",
                  "#7A9A3B", "#6D4C7D", "#2A9D8F", "#B08968", "#5E6B5C"],
 
     "font": "Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
