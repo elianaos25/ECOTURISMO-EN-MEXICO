@@ -68,20 +68,10 @@ Alternativa: **New → Blueprint** lee `render.yaml` y crea el servicio con esos
 
 ---
 
-## 3. Guion de presentación (5 minutos)
-
-| Tiempo | Qué muestro en pantalla | Qué digo |
-|--------|-------------------------|----------|
-| **0:00–0:40** · Contexto | Encabezado y tarjetas | "Soy un operador de ecoturismo. Quiero que mis clientes sepan dónde, cuándo y qué mamíferos pueden ver sin dañarlos. Uso 1 millón de registros del SNIB; tras limpiar quedan 610 mil, 673 especies, y casi 3 de cada 10 solo existen en México." |
-| **0:40–1:30** · Limpieza | `data/cleaning_log.csv` o `docs/03` | "El archivo traía trampas: registros de Colombia y Centroamérica, estados con nombres largos, ballenas sin estado porque están en el mar, subespecies, fósiles y perros domésticos. No borré filas a ciegas: cada gráfico usa su propia regla. Un registro sin fecha sigue en el mapa, pero no en el calendario." |
-| **1:30–2:30** · ¿A dónde ir? | **Mapa**: el número en cada burbuja son las especies endémicas. Clic en **Oaxaca** → cambian tarjetas, treemap y calendario | "El mapa no muestra cuántos registros hay, sino cuántas especies solo existen aquí: ese es el gancho turístico. Jalisco y Oaxaca tienen 75 cada uno. Al elegir Oaxaca, todo el panel cuenta la historia de ese estado." |
-| **2:30–3:20** · ¿Qué vive ahí? | **Treemap**: tamaño = registros, color = riesgo NOM-059, ★ = endémica. Clic en una especie → se abre la **ficha** | "Cada rectángulo es una especie. Los rojos están en peligro. Al hacer clic se abre su ficha: si es endémica, su categoría de riesgo, en qué ANP se ha visto, su altitud y un reloj de temporada con el mes en que más se registra. En el mapa se resaltan sus puntos." |
-| **3:20–4:00** · ¿Cuándo ir? | **Calendario** (heatmap): clic en una celda | "Cada fila suma 100%: se comparan patrones, no tamaños. Las ballenas concentran casi la mitad de sus registros en febrero y marzo. Es una pista de temporada, no una garantía, porque también refleja cuándo se muestreó." |
-| **4:00–5:00** · Cierre y arquitectura | Sección verde → `config.py`, `data_loader.py`, `figures.py`, `app.py` | "El cierre cambia según la selección: especies sensibles y ANP sugeridas. Técnicamente: `config` tiene colores y constantes; `data_loader`, filtros puros; `figures`, funciones DataFrame → figura; `app`, el layout y 8 callbacks. Un clic nunca dibuja directamente: cambia un control global y los callbacks redibujan todo." |
 
 ---
 
-## 4. Chuleta de modificaciones en vivo
+## 3. Chuleta de modificaciones en vivo
 
 | Me piden… | Archivo | Qué cambio |
 |-----------|---------|------------|
