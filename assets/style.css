@@ -1,0 +1,127 @@
+/* assets/style.css — Dash carga automáticamente todo lo que esté en /assets.
+   Los colores replican config.THEME (si cambias la paleta, cambia también estas variables). */
+:root {
+  --bg: #F6F2E9;
+  --card: #FFFFFF;
+  --text: #1F2A1F;
+  --muted: #5E6B5C;
+  --primary: #1F5C3A;
+  --secondary: #7A9A3B;
+  --earth: #9C6B3C;
+  --accent: #C8553D;
+  --line: #E4DDCD;
+  /* Colores de los componentes de Dash 4 (slider, dropdown, radio) */
+  --Dash-Fill-Interactive-Strong: #1F5C3A;
+  --Dash-Fill-Interactive-Weak: #EEF3E4;
+  --Dash-Fill-Primary-Hover: #EEF3E4;
+  --Dash-Fill-Primary-Active: #DCE7C8;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+}
+.page { max-width: 1320px; margin: 0 auto; padding: 0 20px 40px; }
+
+/* Encabezado */
+.header { padding: 32px 0 8px; border-bottom: 4px solid var(--primary); margin-bottom: 18px; }
+.header h1 { margin: 0; font-size: 2rem; color: var(--primary); letter-spacing: -0.5px; }
+.subtitle { margin: 6px 0 0; color: var(--muted); font-size: 1.05rem; }
+.warning { margin-top: 10px; padding: 10px 14px; background: #FCEBD9; border-left: 4px solid var(--accent); }
+
+/* Secciones */
+section { margin: 26px 0; }
+h2 { font-size: 1.35rem; margin: 0 0 6px; color: var(--primary); }
+h3 { font-size: 1rem; margin: 0 0 8px; color: var(--text); font-weight: 600; }
+.lead { font-size: 1.08rem; max-width: 900px; margin: 0 0 16px; }
+.help { color: var(--muted); margin: 0 0 12px; font-size: .95rem; }
+.insight {
+  margin: 12px 0 0; padding: 10px 14px; background: #EEF3E4;
+  border-left: 4px solid var(--secondary); border-radius: 4px;
+}
+
+/* KPIs */
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.kpi { background: var(--card); border-radius: 10px; padding: 14px 16px; border-top: 4px solid var(--primary);
+       box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+.kpi:nth-child(3) { border-top-color: var(--secondary); }
+.kpi:nth-child(4) { border-top-color: var(--accent); }
+.kpi:nth-child(5) { border-top-color: var(--earth); }
+.kpi-value { font-size: 1.9rem; font-weight: 700; line-height: 1.1; }
+.kpi-label { color: var(--muted); font-size: .9rem; }
+
+/* Controles: barra fija al hacer scroll */
+.controls {
+  position: sticky; top: 0; z-index: 20;
+  display: grid; grid-template-columns: repeat(4, minmax(160px, 1fr));
+  gap: 10px; align-items: end;
+  background: var(--card); padding: 12px 14px; border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.08);
+}
+.control-label { display: block; font-size: .78rem; font-weight: 600; color: var(--muted);
+                 text-transform: uppercase; letter-spacing: .4px; margin-bottom: 4px; }
+.btn { background: var(--primary); color: white; border: 0; border-radius: 8px; padding: 10px 14px;
+       font-weight: 600; cursor: pointer; height: 38px; }
+.btn:hover { background: #164a2e; }
+.card-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.toggle label { margin-left: 10px; font-size: .9rem; cursor: pointer; }
+.toggle input { accent-color: var(--primary); margin-right: 4px; }
+.summary { margin: 10px 2px 0; color: var(--primary); font-weight: 600; }
+
+/* Tarjetas y rejilla */
+.grid-2 { display: grid; grid-template-columns: 1fr 1.15fr; gap: 14px; }
+.stack { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.card { background: var(--card); border-radius: 10px; padding: 14px; box-shadow: 0 1px 3px rgba(0,0,0,.06);
+        min-width: 0; }
+
+/* Cierre */
+.closing { background: var(--primary); color: #F6F2E9; padding: 20px 24px; border-radius: 12px; }
+.closing h2 { color: #FFFFFF; }
+.tips { margin: 8px 0 0; padding-left: 20px; }
+.tips li { margin: 4px 0; }
+
+.footer { color: var(--muted); font-size: .85rem; margin-top: 20px; }
+
+/* Responsivo */
+@media (max-width: 1100px) {
+  .controls { grid-template-columns: repeat(2, 1fr); position: static; }
+  .grid-2 { grid-template-columns: 1fr; }
+}
+
+/* ---------- Leyenda del treemap ---------- */
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .8rem; color: var(--muted); margin-top: 6px; }
+.legend span { display: inline-flex; align-items: center; gap: 5px; }
+.legend i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+
+/* ---------- FICHA lateral de especie ---------- */
+.ficha {
+  position: fixed; top: 0; right: 0; height: 100vh; width: min(400px, 92vw);
+  background: var(--card); box-shadow: -8px 0 24px rgba(0,0,0,.18); z-index: 50;
+  padding: 22px 22px 30px; overflow-y: auto;
+  transform: translateX(105%); transition: transform .35s ease;
+  border-left: 6px solid var(--primary);
+}
+.ficha.open { transform: translateX(0); }
+.ficha-close { position: absolute; top: 10px; right: 12px; border: 0; background: transparent;
+               font-size: 1.8rem; line-height: 1; cursor: pointer; color: var(--muted); }
+.ficha-kicker { font-size: .75rem; letter-spacing: .6px; color: var(--earth); font-weight: 700; }
+.ficha-title { margin: 4px 0 0; font-size: 1.6rem; color: var(--primary); text-transform: capitalize; }
+.ficha-sci { font-style: italic; color: var(--muted); margin-bottom: 10px; }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 14px; }
+.badge { padding: 4px 10px; border-radius: 999px; font-size: .8rem; font-weight: 600; }
+.ficha-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.ficha-stats div { background: var(--bg); border-radius: 8px; padding: 8px 10px; }
+.ficha-stats b { display: block; font-size: 1.15rem; }
+.ficha-stats span { font-size: .78rem; color: var(--muted); }
+.ficha-sub { margin: 16px 0 6px; font-weight: 700; font-size: .85rem; color: var(--primary);
+             text-transform: uppercase; letter-spacing: .4px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { background: #EEF3E4; color: var(--primary); border-radius: 6px; padding: 3px 8px; font-size: .8rem; }
+.muted { color: var(--muted); font-size: .85rem; }
+.ficha-tip { margin: 0; font-size: .92rem; }
+.ficha-warn { margin-top: 10px; font-size: .85rem; color: var(--accent); font-weight: 600; }
+.ficha-link { display: inline-block; margin-top: 8px; color: var(--primary); font-weight: 600; }
